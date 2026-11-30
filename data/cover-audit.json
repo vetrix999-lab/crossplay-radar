@@ -5,9 +5,9 @@
     "existing_passed": 333,
     "existing_failed": 11,
     "steam_added": 0,
-    "fallback_added": 0,
-    "missing": 60,
-    "http_content_verified": 333
+    "fallback_added": 2,
+    "missing": 58,
+    "http_content_verified": 335
   },
   "unresolved": [
     {
@@ -29,6 +29,11 @@
       "name": "World of Warships: Legends",
       "reason": "No validated image from exact-title sources",
       "existing_url": ""
+    },
+    {
+      "name": "F1 25",
+      "reason": "No validated image from exact-title sources",
+      "existing_url": "https://upload.wikimedia.org/wikipedia/en/9/9e/F1_25_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
     },
     {
       "name": "Asphalt Legends Unite",
@@ -76,11 +81,6 @@
       "existing_url": ""
     },
     {
-      "name": "Diablo II Resurrected",
-      "reason": "No validated image from exact-title sources",
-      "existing_url": "https://upload.wikimedia.org/wikipedia/en/8/88/Diablo_2_Resurrected_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
-    },
-    {
       "name": "Diablo Immortal",
       "reason": "No validated image from exact-title sources",
       "existing_url": "https://upload.wikimedia.org/wikipedia/en/c/c0/Diablo_Immortal_App_Logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
@@ -116,19 +116,14 @@
       "existing_url": ""
     },
     {
-      "name": "NBA 2K25",
-      "reason": "No validated image from exact-title sources",
-      "existing_url": ""
-    },
-    {
       "name": "Rec Room",
       "reason": "No validated image from exact-title sources",
       "existing_url": ""
     },
     {
-      "name": "Splitgate 2",
+      "name": "Rumbleverse",
       "reason": "No validated image from exact-title sources",
-      "existing_url": ""
+      "existing_url": "https://upload.wikimedia.org/wikipedia/en/9/9b/Rumbleverse_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
     },
     {
       "name": "Star Wars Hunters",
@@ -146,11 +141,6 @@
       "existing_url": ""
     },
     {
-      "name": "XDefiant",
-      "reason": "No validated image from exact-title sources",
-      "existing_url": "https://upload.wikimedia.org/wikipedia/en/a/ad/XDefiant_covert_art.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
-    },
-    {
       "name": "Zenless Zone Zero",
       "reason": "No validated image from exact-title sources",
       "existing_url": ""
@@ -161,19 +151,24 @@
       "existing_url": ""
     },
     {
+      "name": "Civilization VII",
+      "reason": "No validated image from exact-title sources",
+      "existing_url": "https://upload.wikimedia.org/wikipedia/en/d/d5/Civilization_VII_cover.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    {
       "name": "Borderlands Game of the Year",
       "reason": "No validated image from exact-title sources",
       "existing_url": ""
     },
     {
-      "name": "State of Decay 2",
-      "reason": "No validated image from exact-title sources",
-      "existing_url": "https://upload.wikimedia.org/wikipedia/en/9/9d/State_of_Decay_2_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
-    },
-    {
       "name": "Hell Let Loose Vietnam",
       "reason": "No validated image from exact-title sources",
       "existing_url": ""
+    },
+    {
+      "name": "Escape from Tarkov",
+      "reason": "No validated image from exact-title sources",
+      "existing_url": "https://upload.wikimedia.org/wikipedia/en/2/20/Escape_from_Tarkov.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
     },
     {
       "name": "Halo Master Chief Collection",
@@ -276,16 +271,6 @@
       "existing_url": ""
     },
     {
-      "name": "Age of Empires II: Definitive Edition",
-      "reason": "No validated image from exact-title sources",
-      "existing_url": "https://upload.wikimedia.org/wikipedia/en/4/45/Age_of_Empires_II_Definitive_Edition_cover_art.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
-    },
-    {
-      "name": "Call of Duty: Black Ops 7",
-      "reason": "No validated image from exact-title sources",
-      "existing_url": "https://upload.wikimedia.org/wikipedia/en/a/a3/Call_of_Duty_Black_Ops_7_Key_Art.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
-    },
-    {
       "name": "EA Sports FC 24",
       "reason": "No validated image from exact-title sources",
       "existing_url": ""
@@ -359,6 +344,11 @@
       "name": "The Jackbox Party Pack 11",
       "reason": "No validated image from exact-title sources",
       "existing_url": ""
+    },
+    {
+      "name": "Tony Hawk's Pro Skater 3 + 4",
+      "reason": "No validated image from exact-title sources",
+      "existing_url": "https://upload.wikimedia.org/wikipedia/en/8/82/Tony_Hawk%27s_Pro_Skater_3_%2B_4_cover_art.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
     },
     {
       "name": "Hot Wheels Unleashed 2 - Turbocharged",
