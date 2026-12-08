@@ -1,14 +1,14 @@
 {
-  "run_date": "2026-12-01",
+  "run_date": "2026-12-08",
   "counts": {
     "pending_total": 370,
-    "due": 216,
-    "attempted": 216,
+    "due": 153,
+    "attempted": 153,
     "search_requests": 0,
     "official_candidates": 0,
     "official_pages_fetched": 0,
     "official_page_failures": 0,
-    "errors": 648,
+    "errors": 459,
     "verified_promotions": 0
   },
   "total_saved": 378,
