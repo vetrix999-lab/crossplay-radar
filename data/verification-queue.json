@@ -47,14 +47,9 @@
       "source": "https://www.ea.com/games/apex-legends/about/frequently-asked-questions",
       "checkedAt": "2026-10-31",
       "officialSource": true,
-      "review": {
-        "result": "official_page_pair_and_crossplay_terms_needs_manual_context",
-        "http": 200,
-        "platform_terms": true,
-        "crossplay_terms": true
-      },
+      "review": "fetch_failed",
       "nextAction": "revalidate_live_service_and_official_context",
-      "evidenceFetchedAt": "2026-12-09"
+      "error": "HTTP Error 404: Not Found"
     },
     {
       "name": "Call of Duty: Warzone",
@@ -80,7 +75,7 @@
         "crossplay_terms": true
       },
       "nextAction": "revalidate_live_service_and_official_context",
-      "evidenceFetchedAt": "2026-12-09"
+      "evidenceFetchedAt": "2026-12-16"
     },
     {
       "name": "Destiny 2",
@@ -200,7 +195,7 @@
         "crossplay_terms": true
       },
       "nextAction": "revalidate_live_service_and_official_context",
-      "evidenceFetchedAt": "2026-12-09"
+      "evidenceFetchedAt": "2026-12-16"
     },
     {
       "name": "Grounded",
@@ -266,7 +261,7 @@
         "crossplay_terms": false
       },
       "nextAction": "revalidate_live_service_and_official_context",
-      "evidenceFetchedAt": "2026-12-09"
+      "evidenceFetchedAt": "2026-12-16"
     },
     {
       "name": "World of Warships: Legends",
@@ -382,7 +377,7 @@
         "crossplay_terms": true
       },
       "nextAction": "revalidate_live_service_and_official_context",
-      "evidenceFetchedAt": "2026-12-09"
+      "evidenceFetchedAt": "2026-12-16"
     },
     {
       "name": "F1 25",
@@ -398,7 +393,7 @@
         "crossplay_terms": true
       },
       "nextAction": "revalidate_live_service_and_official_context",
-      "evidenceFetchedAt": "2026-12-09"
+      "evidenceFetchedAt": "2026-12-16"
     },
     {
       "name": "Need for Speed Unbound",
@@ -414,7 +409,7 @@
         "crossplay_terms": true
       },
       "nextAction": "revalidate_live_service_and_official_context",
-      "evidenceFetchedAt": "2026-12-09"
+      "evidenceFetchedAt": "2026-12-16"
     },
     {
       "name": "Disney Speedstorm",
@@ -561,7 +556,7 @@
         "crossplay_terms": true
       },
       "nextAction": "revalidate_live_service_and_official_context",
-      "evidenceFetchedAt": "2026-12-09"
+      "evidenceFetchedAt": "2026-12-16"
     },
     {
       "name": "It Takes Two",
@@ -577,7 +572,7 @@
         "crossplay_terms": true
       },
       "nextAction": "revalidate_live_service_and_official_context",
-      "evidenceFetchedAt": "2026-12-09"
+      "evidenceFetchedAt": "2026-12-16"
     },
     {
       "name": "Battlefield 6",
@@ -853,7 +848,7 @@
         "crossplay_terms": true
       },
       "nextAction": "revalidate_live_service_and_official_context",
-      "evidenceFetchedAt": "2026-12-09"
+      "evidenceFetchedAt": "2026-12-16"
     },
     {
       "name": "Skull and Bones",
@@ -999,7 +994,7 @@
         "crossplay_terms": true
       },
       "nextAction": "revalidate_live_service_and_official_context",
-      "evidenceFetchedAt": "2026-12-09"
+      "evidenceFetchedAt": "2026-12-16"
     },
     {
       "name": "Battlefield V",
@@ -1595,7 +1590,7 @@
         "crossplay_terms": false
       },
       "nextAction": "revalidate_live_service_and_official_context",
-      "evidenceFetchedAt": "2026-12-09"
+      "evidenceFetchedAt": "2026-12-16"
     },
     {
       "name": "Borderlands 4",
@@ -1712,7 +1707,7 @@
         "crossplay_terms": true
       },
       "nextAction": "revalidate_live_service_and_official_context",
-      "evidenceFetchedAt": "2026-12-09"
+      "evidenceFetchedAt": "2026-12-16"
     },
     {
       "name": "Throne and Liberty",
