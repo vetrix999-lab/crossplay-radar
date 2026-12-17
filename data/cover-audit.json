@@ -1,13 +1,13 @@
 {
   "stats": {
     "total": 404,
-    "existing_checked": 347,
-    "existing_passed": 335,
-    "existing_failed": 12,
-    "steam_added": 0,
-    "fallback_added": 1,
+    "existing_checked": 348,
+    "existing_passed": 334,
+    "existing_failed": 14,
+    "steam_added": 1,
+    "fallback_added": 0,
     "missing": 56,
-    "http_content_verified": 336
+    "http_content_verified": 335
   },
   "unresolved": [
     {
@@ -161,14 +161,14 @@
       "existing_url": ""
     },
     {
-      "name": "State of Decay 2",
-      "reason": "No validated image from exact-title sources",
-      "existing_url": "https://upload.wikimedia.org/wikipedia/en/9/9d/State_of_Decay_2_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
-    },
-    {
       "name": "Hell Let Loose Vietnam",
       "reason": "No validated image from exact-title sources",
       "existing_url": ""
+    },
+    {
+      "name": "Escape from Tarkov",
+      "reason": "No validated image from exact-title sources",
+      "existing_url": "https://upload.wikimedia.org/wikipedia/en/2/20/Escape_from_Tarkov.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
     },
     {
       "name": "Halo Master Chief Collection",
@@ -179,6 +179,11 @@
       "name": "Gears of War Reloaded",
       "reason": "No validated image from exact-title sources",
       "existing_url": ""
+    },
+    {
+      "name": "Helldivers",
+      "reason": "No validated image from exact-title sources",
+      "existing_url": "https://upload.wikimedia.org/wikipedia/en/c/c7/Helldivers_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
     },
     {
       "name": "Call of Duty: Modern Warfare II",
@@ -206,11 +211,6 @@
       "existing_url": "https://upload.wikimedia.org/wikipedia/en/b/be/F1_22_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
     },
     {
-      "name": "FIFA 23",
-      "reason": "No validated image from exact-title sources",
-      "existing_url": "https://upload.wikimedia.org/wikipedia/en/a/a6/FIFA_23_Cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
-    },
-    {
       "name": "Ghostbusters: Spirits Unleashed",
       "reason": "No validated image from exact-title sources",
       "existing_url": ""
@@ -236,11 +236,6 @@
       "existing_url": ""
     },
     {
-      "name": "Madden NFL 24",
-      "reason": "No validated image from exact-title sources",
-      "existing_url": "https://upload.wikimedia.org/wikipedia/en/b/b0/Madden_NFL_24_Cover.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
-    },
-    {
       "name": "Nerf Legends",
       "reason": "No validated image from exact-title sources",
       "existing_url": ""
@@ -261,11 +256,6 @@
       "existing_url": ""
     },
     {
-      "name": "Dungeons & Dragons: Dark Alliance",
-      "reason": "No validated image from exact-title sources",
-      "existing_url": "https://upload.wikimedia.org/wikipedia/en/b/be/Dark_Alliance_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
-    },
-    {
       "name": "Outbreak",
       "reason": "No validated image from exact-title sources",
       "existing_url": ""
@@ -274,6 +264,16 @@
       "name": "Secret Neighbor",
       "reason": "No validated image from exact-title sources",
       "existing_url": ""
+    },
+    {
+      "name": "Ghost of Tsushima",
+      "reason": "No validated image from exact-title sources",
+      "existing_url": "https://upload.wikimedia.org/wikipedia/en/b/b6/Ghost_of_Tsushima.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    {
+      "name": "Age of Empires II: Definitive Edition",
+      "reason": "No validated image from exact-title sources",
+      "existing_url": "https://upload.wikimedia.org/wikipedia/en/4/45/Age_of_Empires_II_Definitive_Edition_cover_art.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
     },
     {
       "name": "EA Sports FC 24",
@@ -316,6 +316,11 @@
       "existing_url": ""
     },
     {
+      "name": "Daemon X Machina: Titanic Scion",
+      "reason": "No validated image from exact-title sources",
+      "existing_url": "https://upload.wikimedia.org/wikipedia/en/5/5b/Daemon_X_Machina_Titanic_Scion_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    {
       "name": "Off The Grid",
       "reason": "No validated image from exact-title sources",
       "existing_url": ""
@@ -346,9 +351,9 @@
       "existing_url": ""
     },
     {
-      "name": "Tony Hawk's Pro Skater 3 + 4",
+      "name": "Hot Wheels Unleashed 2 - Turbocharged",
       "reason": "No validated image from exact-title sources",
-      "existing_url": "https://upload.wikimedia.org/wikipedia/en/8/82/Tony_Hawk%27s_Pro_Skater_3_%2B_4_cover_art.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+      "existing_url": "https://upload.wikimedia.org/wikipedia/en/1/18/Hot_Wheels_Unleashed_2_Turbocharged_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
     }
   ]
 }
