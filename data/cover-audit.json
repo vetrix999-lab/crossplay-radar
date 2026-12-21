@@ -2,21 +2,16 @@
   "stats": {
     "total": 404,
     "existing_checked": 348,
-    "existing_passed": 334,
-    "existing_failed": 14,
-    "steam_added": 1,
-    "fallback_added": 0,
-    "missing": 56,
+    "existing_passed": 333,
+    "existing_failed": 15,
+    "steam_added": 0,
+    "fallback_added": 2,
+    "missing": 54,
     "http_content_verified": 335
   },
   "unresolved": [
     {
       "name": "Fortnite",
-      "reason": "No validated image from exact-title sources",
-      "existing_url": ""
-    },
-    {
-      "name": "Fall Guys",
       "reason": "No validated image from exact-title sources",
       "existing_url": ""
     },
@@ -29,11 +24,6 @@
       "name": "World of Warships: Legends",
       "reason": "No validated image from exact-title sources",
       "existing_url": ""
-    },
-    {
-      "name": "F1 25",
-      "reason": "No validated image from exact-title sources",
-      "existing_url": "https://upload.wikimedia.org/wikipedia/en/9/9e/F1_25_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
     },
     {
       "name": "Asphalt Legends Unite",
@@ -79,6 +69,16 @@
       "name": "Call of Duty Modern Warfare III",
       "reason": "No validated image from exact-title sources",
       "existing_url": ""
+    },
+    {
+      "name": "Diablo II Resurrected",
+      "reason": "No validated image from exact-title sources",
+      "existing_url": "https://upload.wikimedia.org/wikipedia/en/8/88/Diablo_2_Resurrected_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    {
+      "name": "Diablo Immortal",
+      "reason": "No validated image from exact-title sources",
+      "existing_url": "https://upload.wikimedia.org/wikipedia/en/c/c0/Diablo_Immortal_App_Logo.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
     },
     {
       "name": "Final Fantasy XIV",
@@ -141,6 +141,11 @@
       "existing_url": ""
     },
     {
+      "name": "XDefiant",
+      "reason": "No validated image from exact-title sources",
+      "existing_url": "https://upload.wikimedia.org/wikipedia/en/a/ad/XDefiant_covert_art.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    {
       "name": "Zenless Zone Zero",
       "reason": "No validated image from exact-title sources",
       "existing_url": ""
@@ -151,24 +156,19 @@
       "existing_url": ""
     },
     {
-      "name": "Civilization VII",
-      "reason": "No validated image from exact-title sources",
-      "existing_url": "https://upload.wikimedia.org/wikipedia/en/d/d5/Civilization_VII_cover.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
-    },
-    {
       "name": "Borderlands Game of the Year",
       "reason": "No validated image from exact-title sources",
       "existing_url": ""
     },
     {
+      "name": "State of Decay 2",
+      "reason": "No validated image from exact-title sources",
+      "existing_url": "https://upload.wikimedia.org/wikipedia/en/9/9d/State_of_Decay_2_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    {
       "name": "Hell Let Loose Vietnam",
       "reason": "No validated image from exact-title sources",
       "existing_url": ""
-    },
-    {
-      "name": "Escape from Tarkov",
-      "reason": "No validated image from exact-title sources",
-      "existing_url": "https://upload.wikimedia.org/wikipedia/en/2/20/Escape_from_Tarkov.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
     },
     {
       "name": "Halo Master Chief Collection",
@@ -191,11 +191,6 @@
       "existing_url": ""
     },
     {
-      "name": "Where Winds Meet",
-      "reason": "No validated image from exact-title sources",
-      "existing_url": "https://upload.wikimedia.org/wikipedia/en/4/43/Where_Winds_Meet_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
-    },
-    {
       "name": "DOOM + DOOM II",
       "reason": "No validated image from exact-title sources",
       "existing_url": ""
@@ -209,6 +204,11 @@
       "name": "F1 22",
       "reason": "No validated image from exact-title sources",
       "existing_url": "https://upload.wikimedia.org/wikipedia/en/b/be/F1_22_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    {
+      "name": "FIFA 23",
+      "reason": "No validated image from exact-title sources",
+      "existing_url": "https://upload.wikimedia.org/wikipedia/en/a/a6/FIFA_23_Cover.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
     },
     {
       "name": "Ghostbusters: Spirits Unleashed",
@@ -236,6 +236,11 @@
       "existing_url": ""
     },
     {
+      "name": "Madden NFL 24",
+      "reason": "No validated image from exact-title sources",
+      "existing_url": "https://upload.wikimedia.org/wikipedia/en/b/b0/Madden_NFL_24_Cover.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    {
       "name": "Nerf Legends",
       "reason": "No validated image from exact-title sources",
       "existing_url": ""
@@ -246,14 +251,14 @@
       "existing_url": ""
     },
     {
-      "name": "Vampire: The Masquerade – Bloodhunt",
+      "name": "Warlander",
       "reason": "No validated image from exact-title sources",
       "existing_url": ""
     },
     {
-      "name": "Warlander",
+      "name": "Dungeons & Dragons: Dark Alliance",
       "reason": "No validated image from exact-title sources",
-      "existing_url": ""
+      "existing_url": "https://upload.wikimedia.org/wikipedia/en/b/be/Dark_Alliance_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
     },
     {
       "name": "Outbreak",
@@ -266,14 +271,9 @@
       "existing_url": ""
     },
     {
-      "name": "Ghost of Tsushima",
+      "name": "Call of Duty: Black Ops 7",
       "reason": "No validated image from exact-title sources",
-      "existing_url": "https://upload.wikimedia.org/wikipedia/en/b/b6/Ghost_of_Tsushima.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
-    },
-    {
-      "name": "Age of Empires II: Definitive Edition",
-      "reason": "No validated image from exact-title sources",
-      "existing_url": "https://upload.wikimedia.org/wikipedia/en/4/45/Age_of_Empires_II_Definitive_Edition_cover_art.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+      "existing_url": "https://upload.wikimedia.org/wikipedia/en/a/a3/Call_of_Duty_Black_Ops_7_Key_Art.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
     },
     {
       "name": "EA Sports FC 24",
