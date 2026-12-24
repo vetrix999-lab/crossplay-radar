@@ -1,13 +1,13 @@
 {
   "stats": {
     "total": 404,
-    "existing_checked": 348,
-    "existing_passed": 333,
-    "existing_failed": 15,
+    "existing_checked": 350,
+    "existing_passed": 338,
+    "existing_failed": 12,
     "steam_added": 0,
-    "fallback_added": 2,
+    "fallback_added": 0,
     "missing": 54,
-    "http_content_verified": 335
+    "http_content_verified": 338
   },
   "unresolved": [
     {
@@ -141,11 +141,6 @@
       "existing_url": ""
     },
     {
-      "name": "XDefiant",
-      "reason": "No validated image from exact-title sources",
-      "existing_url": "https://upload.wikimedia.org/wikipedia/en/a/ad/XDefiant_covert_art.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
-    },
-    {
       "name": "Zenless Zone Zero",
       "reason": "No validated image from exact-title sources",
       "existing_url": ""
@@ -156,19 +151,24 @@
       "existing_url": ""
     },
     {
+      "name": "Civilization VII",
+      "reason": "No validated image from exact-title sources",
+      "existing_url": "https://upload.wikimedia.org/wikipedia/en/d/d5/Civilization_VII_cover.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
+    },
+    {
       "name": "Borderlands Game of the Year",
       "reason": "No validated image from exact-title sources",
       "existing_url": ""
     },
     {
-      "name": "State of Decay 2",
-      "reason": "No validated image from exact-title sources",
-      "existing_url": "https://upload.wikimedia.org/wikipedia/en/9/9d/State_of_Decay_2_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
-    },
-    {
       "name": "Hell Let Loose Vietnam",
       "reason": "No validated image from exact-title sources",
       "existing_url": ""
+    },
+    {
+      "name": "Escape from Tarkov",
+      "reason": "No validated image from exact-title sources",
+      "existing_url": "https://upload.wikimedia.org/wikipedia/en/2/20/Escape_from_Tarkov.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
     },
     {
       "name": "Halo Master Chief Collection",
@@ -181,14 +181,14 @@
       "existing_url": ""
     },
     {
-      "name": "Helldivers",
-      "reason": "No validated image from exact-title sources",
-      "existing_url": "https://upload.wikimedia.org/wikipedia/en/c/c7/Helldivers_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
-    },
-    {
       "name": "Call of Duty: Modern Warfare II",
       "reason": "No validated image from exact-title sources",
       "existing_url": ""
+    },
+    {
+      "name": "Where Winds Meet",
+      "reason": "No validated image from exact-title sources",
+      "existing_url": "https://upload.wikimedia.org/wikipedia/en/4/43/Where_Winds_Meet_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
     },
     {
       "name": "DOOM + DOOM II",
@@ -199,11 +199,6 @@
       "name": "DKO: Divine Knockout",
       "reason": "No validated image from exact-title sources",
       "existing_url": ""
-    },
-    {
-      "name": "F1 22",
-      "reason": "No validated image from exact-title sources",
-      "existing_url": "https://upload.wikimedia.org/wikipedia/en/b/be/F1_22_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
     },
     {
       "name": "FIFA 23",
@@ -236,11 +231,6 @@
       "existing_url": ""
     },
     {
-      "name": "Madden NFL 24",
-      "reason": "No validated image from exact-title sources",
-      "existing_url": "https://upload.wikimedia.org/wikipedia/en/b/b0/Madden_NFL_24_Cover.jpeg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
-    },
-    {
       "name": "Nerf Legends",
       "reason": "No validated image from exact-title sources",
       "existing_url": ""
@@ -249,6 +239,11 @@
       "name": "PGA Tour 2K23",
       "reason": "No validated image from exact-title sources",
       "existing_url": ""
+    },
+    {
+      "name": "Vampire: The Masquerade – Bloodhunt",
+      "reason": "No validated image from exact-title sources",
+      "existing_url": "https://upload.wikimedia.org/wikipedia/en/d/d2/Bloodhunt_cover.png?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
     },
     {
       "name": "Warlander",
@@ -316,11 +311,6 @@
       "existing_url": ""
     },
     {
-      "name": "Daemon X Machina: Titanic Scion",
-      "reason": "No validated image from exact-title sources",
-      "existing_url": "https://upload.wikimedia.org/wikipedia/en/5/5b/Daemon_X_Machina_Titanic_Scion_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
-    },
-    {
       "name": "Off The Grid",
       "reason": "No validated image from exact-title sources",
       "existing_url": ""
@@ -349,11 +339,6 @@
       "name": "The Jackbox Party Pack 11",
       "reason": "No validated image from exact-title sources",
       "existing_url": ""
-    },
-    {
-      "name": "Hot Wheels Unleashed 2 - Turbocharged",
-      "reason": "No validated image from exact-title sources",
-      "existing_url": "https://upload.wikimedia.org/wikipedia/en/1/18/Hot_Wheels_Unleashed_2_Turbocharged_cover_art.jpg?utm_source=en.wikipedia.org&utm_campaign=api&utm_content=thumbnail_unscaled"
     }
   ]
 }
